@@ -1,0 +1,26 @@
+# ===== ROS2 =====
+build/
+install/
+log/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+
+# ===== Data / Logs =====
+*.csv
+*.bag
+*.db3
+
+# ===== ML artifacts =====
+*.pth
+*.pt
+*.onnx
+
+# ===== Editor =====
+.vscode/
+
+# ===== Temporary =====
+tmp/
+.cache/
